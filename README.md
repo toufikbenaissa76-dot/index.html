@@ -3,22 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   <title>Guide pratique – L'innovation technologique dans l'enseignement du français</title>
   <style>
-    * {
+    /* ===== RESET & PROTECTIONS ===== */
+    *,
+    *::before,
+    *::after {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
+    }
+
+    html {
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
     }
 
     body {
       font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       background-color: #f5f7fa;
       color: #1e2b3c;
-      line-height: 1.6;
+      line-height: 1.7;
       padding: 2rem 1rem;
+      word-spacing: normal;
+      letter-spacing: normal;
+      white-space: normal;
+      overflow-wrap: break-word;
     }
 
+    /* ===== CONTENEUR ===== */
     .guide {
       max-width: 1100px;
       margin: 0 auto;
@@ -28,7 +43,7 @@
       padding: 2.5rem 2.5rem;
     }
 
-    /* Couleurs de la charte */
+    /* ===== VARIABLES ===== */
     :root {
       --bleu-fonce: #1a2e4a;
       --bleu-moyen: #2c4a6e;
@@ -39,6 +54,7 @@
       --texte: #1e2b3c;
     }
 
+    /* ===== TYPOGRAPHIE ===== */
     h1 {
       font-size: 2rem;
       color: var(--bleu-fonce);
@@ -46,7 +62,8 @@
       padding-bottom: 0.6rem;
       margin-bottom: 1.8rem;
       font-weight: 700;
-      letter-spacing: -0.02em;
+      letter-spacing: normal;
+      word-spacing: normal;
     }
 
     h2 {
@@ -57,6 +74,7 @@
       font-weight: 600;
       border-left: 6px solid var(--orange);
       padding-left: 1rem;
+      letter-spacing: normal;
     }
 
     h3 {
@@ -65,29 +83,40 @@
       margin-top: 1.4rem;
       margin-bottom: 0.4rem;
       font-weight: 600;
+      letter-spacing: normal;
     }
 
     p {
       margin-bottom: 0.8rem;
+      white-space: normal;
+      word-spacing: normal;
+      letter-spacing: normal;
+      overflow-wrap: break-word;
     }
 
-    ul, ol {
+    ul,
+    ol {
       margin: 0.4rem 0 1rem 1.8rem;
+      padding-left: 0.5rem;
     }
 
     li {
       margin-bottom: 0.3rem;
+      white-space: normal;
+      word-spacing: normal;
     }
 
-    /* Tableaux */
+    /* ===== TABLEAUX ===== */
     table {
       width: 100%;
       border-collapse: collapse;
+      border-spacing: 0;
       margin: 1.2rem 0 1.8rem;
       font-size: 0.95rem;
       border-radius: 12px;
       overflow: hidden;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+      table-layout: auto;
     }
 
     th {
@@ -97,6 +126,8 @@
       padding: 0.8rem 0.6rem;
       text-align: left;
       border: 1px solid #2c4a6e;
+      white-space: normal;
+      word-spacing: normal;
     }
 
     td {
@@ -104,13 +135,16 @@
       border: 1px solid #d0dae6;
       background-color: var(--blanc);
       vertical-align: top;
+      white-space: normal;
+      word-spacing: normal;
+      overflow-wrap: break-word;
     }
 
     tr:nth-child(even) td {
       background-color: #f8fafc;
     }
 
-    /* Cartes / dispositifs */
+    /* ===== DISPOSITIFS ===== */
     .dispositif {
       background: #f9fbfd;
       border-left: 6px solid var(--orange);
@@ -135,7 +169,7 @@
       font-size: 0.75rem;
       padding: 0.2rem 0.8rem;
       border-radius: 20px;
-      letter-spacing: 0.3px;
+      letter-spacing: normal;
       text-transform: uppercase;
       margin-bottom: 0.4rem;
     }
@@ -150,6 +184,7 @@
       margin: 0.3rem 0.3rem 0.3rem 0;
     }
 
+    /* ===== GRILLE D'ÉVALUATION ===== */
     .grille-eval th {
       background-color: var(--bleu-moyen);
     }
@@ -159,6 +194,7 @@
       background-color: #eef3f8;
     }
 
+    /* ===== CONSEILS ===== */
     .conseils {
       background: #fef9e7;
       border-left: 6px solid var(--orange-clair);
@@ -184,7 +220,7 @@
       margin: 2rem 0;
     }
 
-    /* Responsive */
+    /* ===== RESPONSIVE ===== */
     @media (max-width: 700px) {
       .guide {
         padding: 1.5rem;
@@ -198,7 +234,8 @@
       table {
         font-size: 0.85rem;
       }
-      th, td {
+      th,
+      td {
         padding: 0.5rem 0.4rem;
       }
     }
@@ -207,7 +244,7 @@
 <body>
   <div class="guide">
 
-    <!-- ===== PAGE 1 : COUVERTURE ===== -->
+    <!-- ===== COUVERTURE ===== -->
     <header>
       <div class="badge">Soutenance de doctorat</div>
       <h1>L'innovation technologique dans l'enseignement du français à l'université</h1>
@@ -224,7 +261,7 @@
 
     <hr>
 
-    <!-- ===== PAGE 2 : TABLE DES MATIÈRES ===== -->
+    <!-- ===== TABLE DES MATIÈRES ===== -->
     <h2>Table des matières</h2>
     <ul style="list-style:none; margin-left:0; columns:2; column-gap:2rem;">
       <li>Introduction et objectifs — 3</li>
@@ -241,7 +278,7 @@
 
     <hr>
 
-    <!-- ===== PAGE 3 : INTRODUCTION ET OBJECTIFS ===== -->
+    <!-- ===== INTRODUCTION ET OBJECTIFS ===== -->
     <h2>Introduction et objectifs</h2>
     <h3>Pourquoi ce livret ?</h3>
     <p>Ce livret présente cinq dispositifs pédagogiques qui articulent les technologies de l'information et de la communication pour l'enseignement (TICE) et l'approche par les tâches dans l'enseignement du français à l'université.</p>
@@ -266,7 +303,7 @@
 
     <hr>
 
-    <!-- ===== PAGE 4 : OUTILS NUMÉRIQUES ===== -->
+    <!-- ===== OUTILS NUMÉRIQUES ===== -->
     <h2>Les outils numériques</h2>
     <p><strong>Des outils simples et accessibles</strong></p>
     <table>
@@ -288,7 +325,7 @@
 
     <hr>
 
-    <!-- ===== PAGE 5 : DISPOSITIF 1 ===== -->
+    <!-- ===== DISPOSITIF 1 ===== -->
     <div class="dispositif">
       <h2>Réserver un hébergement</h2>
       <p><em>Scénario multimédia</em></p>
@@ -319,7 +356,7 @@
 
     <hr>
 
-    <!-- ===== PAGE 6 : DISPOSITIF 2 ===== -->
+    <!-- ===== DISPOSITIF 2 ===== -->
     <div class="dispositif">
       <h2>Podcast universitaire</h2>
       <p><em>Production orale authentique</em></p>
@@ -349,7 +386,7 @@
 
     <hr>
 
-    <!-- ===== PAGE 7 : DISPOSITIF 3 ===== -->
+    <!-- ===== DISPOSITIF 3 ===== -->
     <div class="dispositif">
       <h2>Vidéo argumentative</h2>
       <p><em>Défendre un point de vue</em></p>
@@ -380,7 +417,7 @@
 
     <hr>
 
-    <!-- ===== PAGE 8 : DISPOSITIF 4 ===== -->
+    <!-- ===== DISPOSITIF 4 ===== -->
     <div class="dispositif">
       <h2>Guide numérique collaboratif</h2>
       <p><em>Informer et orienter les nouveaux étudiants</em></p>
@@ -411,7 +448,7 @@
 
     <hr>
 
-    <!-- ===== PAGE 9 : DISPOSITIF 5 ===== -->
+    <!-- ===== DISPOSITIF 5 ===== -->
     <div class="dispositif">
       <h2>Escape game numérique</h2>
       <p><em>Apprendre en jouant</em></p>
@@ -441,7 +478,7 @@
 
     <hr>
 
-    <!-- ===== PAGE 10 : GRILLE D'ÉVALUATION ===== -->
+    <!-- ===== GRILLE D'ÉVALUATION ===== -->
     <h2>Grille d'évaluation</h2>
     <p><em>Synthétique et réutilisable</em></p>
     <table class="grille-eval">
@@ -474,7 +511,7 @@
 
     <hr>
 
-    <!-- ===== PAGE 11 : CONDITIONS DE RÉUSSITE ===== -->
+    <!-- ===== CONDITIONS DE RÉUSSITE ===== -->
     <h2>Conditions de réussite</h2>
     <p><em>Avant, pendant, après</em></p>
 
@@ -503,7 +540,7 @@
 
     <hr>
 
-    <!-- ===== PAGE 12 : CONCLUSION ET RÉFÉRENCES ===== -->
+    <!-- ===== CONCLUSION ET RÉFÉRENCES ===== -->
     <h2>Conclusion et ressources</h2>
     <p><em>Accès à la version numérique</em></p>
     <p>L'intégration des TICE dans une approche par les tâches favorise l'engagement des étudiants, l'authenticité des situations de communication et la production collaborative. Ces cinq dispositifs sont des pistes adaptables selon le niveau, le contexte et les équipements disponibles.</p>
